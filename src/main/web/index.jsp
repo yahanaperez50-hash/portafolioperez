@@ -1070,9 +1070,6 @@
                     <span class="tech-tag">Responsive</span>
                     <!-- BOTONES -->
                     <div class="project-buttons">
-                        <a href="Semanas/Semana12/semana12.jsp" class="btn-ingresar">
-                            <i class="fas fa-sign-in-alt"></i> Ingresar
-                        </a>
                         <a href="Manuales/Manual12.pdf" class="btn-manual">
                             <i class="fas fa-book"></i> Manual
                         </a>
@@ -1088,9 +1085,6 @@
                     <span class="tech-tag">JS</span>
                     <!-- BOTONES -->
                     <div class="project-buttons">
-                        <a href="Semanas/Semana13/semana13.jsp" class="btn-ingresar">
-                            <i class="fas fa-sign-in-alt"></i> Ingresar
-                        </a>
                         <a href="Manuales/Manual13.pdf" class="btn-manual">
                             <i class="fas fa-book"></i> Manual
                         </a>
@@ -1113,9 +1107,6 @@
                         </a>
                     </div>
                 </div>
-                
-                
-                
             </div>
         </section>
 

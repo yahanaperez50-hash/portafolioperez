@@ -696,7 +696,6 @@
                 Ejercicios prácticos de programación en Java para sistemas de alquiler, cálculos de costos y gestión de vehículos.
             </p>
         </header>
-
         <!-- ====== TARJETA DE INFORMACIÓN ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -708,48 +707,6 @@
             </p>
         </section>
 
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Renta Car -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                    Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-car"></i></div>
-                
-                <h4>Renta Car</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-flag"></i> Alquiler de autos con 3 tipos de vehículo</p>
-                    <p><i class="fas fa-road"></i> Recargo por km excedido</p>
-                    <div class="vehiculos-lista">
-                        <span class="vehiculo-tag"><i class="fas fa-car"></i> Económico</span>
-                        <span class="vehiculo-tag"><i class="fas fa-car-side"></i> Estándar</span>
-                        <span class="vehiculo-tag"><i class="fas fa-truck"></i> SUV</span>
-                    </div>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🚗 Sistema de Alquiler de Autos en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Próximamente -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                    Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-clipboard-list"></i></div>
-                
-                <h4>Gestión de Flota</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-tachometer-alt"></i> Control de vehículos disponibles</p>
-                    <p><i class="fas fa-chart-line"></i> Reporte de alquileres</p>
-                    <p><i class="fas fa-cog"></i> Mantenimiento de vehículos</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔮 Ejercicio en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
 
         <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
@@ -794,7 +751,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

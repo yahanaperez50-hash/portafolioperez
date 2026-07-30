@@ -690,45 +690,6 @@
                 Imprime y suma la serie aritmética con diferencia constante.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Serie Aritmetica -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-chart-line"></i></div>
-                <h4>Serie Aritmética</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-list-ol"></i> Serie: 3, 10, 17, 24, 31...</p>
-                    <p><i class="fas fa-plus-circle"></i> Suma de la serie hasta n términos</p>
-                    <p><i class="fas fa-arrow-right"></i> Diferencia constante: +7</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔢 Calculadora de Series Aritméticas en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Próximamente -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-calculator"></i></div>                
-                <h4>Suma de Secuencias</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-list-ul"></i> Genera secuencias personalizadas</p>
-                    <p><i class="fas fa-sigma"></i> Calcula sumatorias</p>
-                    <p><i class="fas fa-percent"></i> Encuentra términos específicos</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔮 Ejercicio en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -787,7 +748,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

@@ -690,47 +690,6 @@
                 Calcula el sueldo de un vendedor aplicando comisiones por ventas y descuentos según las políticas de la empresa.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio: Sueldo Vendedor -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-hand-holding-usd"></i></div>
-                
-                <h4>Sueldo Vendedor</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-money-bill-wave"></i> Sueldo base: S/300</p>
-                    <p><i class="fas fa-percent"></i> Comisión: 9% sobre ventas</p>
-                    <p><i class="fas fa-percent"></i> Descuento: 11% sobre el total</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🧮 Calculadora de Sueldo Vendedor en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Espacio para más ejercicios de la semana 03 -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-coins"></i></div>
-                
-                <h4>Sueldo con Bonos</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-money-bill-wave"></i> Sueldo base: S/500</p>
-                    <p><i class="fas fa-star"></i> Bono: 5% por productividad</p>
-                    <p><i class="fas fa-percent"></i> Descuento: 8% ESSALUD</p>
-                </div>
-                <a href="#" class="btn-ejecutar" )">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -789,7 +748,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

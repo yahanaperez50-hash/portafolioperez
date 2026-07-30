@@ -703,62 +703,6 @@
                 calcular hipotenusas y otros métodos esenciales para desarrollar aplicaciones numéricas.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Calculadora de Áreas -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-circle"></i></div>                
-                <h4>Calculadora de Áreas</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-calculator"></i> Usa <span class="tag">Math.PI</span> para áreas</p>
-                    <p><i class="fas fa-circle"></i> Área del círculo y otras figuras</p>
-                    <p><i class="fas fa-arrow-right"></i> Compara resultados con Math.PI</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔢 Calculadora de Áreas en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Hipotenusa con Math.hypot() -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-triangle"></i></div>                
-                <h4>Hipotenusa Mágica</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-vector-square"></i> Usa <span class="tag">Math.hypot()</span></p>
-                    <p><i class="fas fa-arrows-left-right"></i> Calcula la hipotenusa de un triángulo</p>
-                    <p><i class="fas fa-dice"></i> Métodos adicionales: Math.pow, Math.sqrt</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('📐 Calculadora de Hipotenusa en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 3: Próximamente -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 3
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-chart-bar"></i></div>                
-                <h4>Métodos Estadísticos</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-arrow-up"></i> Uso de Math.max, Math.min</p>
-                    <p><i class="fas fa-sort-numeric-up"></i> Ordenamiento y comparación</p>
-                    <p><i class="fas fa-undo-alt"></i> Math.floor, Math.ceil, Math.round</p>
-                </div>
-                <a href="#" class="btn-ejecutar " onclick="alert('🔮 Ejercicio en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -777,7 +721,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

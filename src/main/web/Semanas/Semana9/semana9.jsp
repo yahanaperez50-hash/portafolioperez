@@ -732,68 +732,6 @@
                 aleatorios con <strong>Math.random()</strong> y a resolver ecuaciones cuadráticas con <strong>Math.sqrt()</strong>.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Simulador de Dados RPG (Fácil) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-dice-d6"></i></div>
-                
-                <span class="dificultad facil">Fácil</span>
-                <h4>Simulador de Dados RPG</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-dice"></i> Lanza un dado de N caras</p>
-                    <p><i class="fas fa-code"></i> Usa <span class="tag">Math.random()</span></p>
-                    <p><i class="fas fa-arrow-right"></i> Simula tiradas aleatorias</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🎲 Simulador de Dados en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Ecuaciones Cuadráticas (Intermedio) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-square-root-alt"></i></div>
-                
-                <span class="dificultad intermedio">Intermedio</span>
-                <h4>Ecuaciones Cuadráticas</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-calculator"></i> Resuelve ax² + bx + c = 0</p>
-                    <p><i class="fas fa-code"></i> Usa <span class="tag">Math.sqrt()</span></p>
-                    <p><i class="fas fa-arrow-right"></i> Encuentra raíces reales y complejas</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('📐 Calculadora de Ecuaciones en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 3: Próximamente -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 3
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-chart-pie"></i></div>
-                
-                <span class="dificultad dificil">Difícil</span>
-                <h4>Distribución de Probabilidad</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-arrow-trend-up"></i> Simula eventos compuestos</p>
-                    <p><i class="fas fa-list"></i> Genera distribuciones estadísticas</p>
-                    <p><i class="fas fa-arrow-right"></i> Analiza resultados aleatorios</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔮 Ejercicio en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -812,7 +750,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

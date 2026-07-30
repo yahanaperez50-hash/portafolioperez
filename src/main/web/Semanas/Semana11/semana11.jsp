@@ -733,68 +733,6 @@
                 y a medir <strong>distancias euclidianas</strong> en el plano cartesiano.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Interés Compuesto (Fácil) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-chart-line"></i></div>
-                
-                <span class="dificultad facil">Fácil</span>
-                <h4>Interés Compuesto</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-calculator"></i> Calcula el interés compuesto</p>
-                    <p><i class="fas fa-arrow-right"></i> Fórmula: <span class="tag">A = P(1 + r/n)^(nt)</span></p>
-                    <p><i class="fas fa-dollar-sign"></i> Aplicación a inversiones y préstamos</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('💰 Calculadora de Interés Compuesto en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Distancia Euclidiana (Intermedio) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-arrows-alt-h"></i></div>
-                
-                <span class="dificultad intermedio">Intermedio</span>
-                <h4>Distancia Euclidiana</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-map-pin"></i> Calcula distancias entre puntos</p>
-                    <p><i class="fas fa-arrow-right"></i> Fórmula: <span class="tag">d = √((x2-x1)² + (y2-y1)²)</span></p>
-                    <p><i class="fas fa-vector-square"></i> Usa <span class="tag">Math.sqrt</span> y <span class="tag">Math.pow</span></p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('📐 Calculadora de Distancias en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 3: Simulación Financiera (Difícil) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 3
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-university"></i></div>
-                
-                <span class="dificultad dificil">Difícil</span>
-                <h4>Simulación Financiera</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-arrow-trend-up"></i> Simula inversiones a largo plazo</p>
-                    <p><i class="fas fa-table"></i> Compara diferentes tasas y periodos</p>
-                    <p><i class="fas fa-chart-pie"></i> Genera proyecciones financieras</p>
-                </div>
-                <a href="#" class="btn-ejecutar disabled" onclick="alert('🔮 Ejercicio en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -821,7 +759,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

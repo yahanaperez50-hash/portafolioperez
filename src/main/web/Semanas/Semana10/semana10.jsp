@@ -733,68 +733,6 @@
                 y a proteger tus aplicaciones de errores por desbordamiento.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Trigonometría Maldita (Intermedio) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-sine"></i></div>
-                
-                <span class="dificultad intermedio">Intermedio</span>
-                <h4>Trigonometría Maldita</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-calculator"></i> Usa <span class="tag">Math.sin</span>, <span class="tag">Math.cos</span>, <span class="tag">Math.tan</span></p>
-                    <p><i class="fas fa-arrow-right"></i> Calcula funciones trigonométricas</p>
-                    <p><i class="fas fa-draw-polygon"></i> Resuelve ángulos y triángulos</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔢 Calculadora Trigonométrica en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Precisión Maldita (Intermedio) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-gem"></i></div>
-                
-                <span class="dificultad intermedio">Intermedio</span>
-                <h4>Precisión Maldita</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-arrow-up"></i> Manejo de números grandes</p>
-                    <p><i class="fas fa-shield-alt"></i> Protege tus operaciones del desbordamiento</p>
-                    <p><i class="fas fa-bolt"></i> Utiliza <span class="tag">Math.addExact</span>, <span class="tag">Math.multiplyExact</span></p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('📊 Calculadora de Precisión en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 3: Cálculo de Rutas (Difícil) -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 3
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-route"></i></div>
-                
-                <span class="dificultad dificil">Difícil</span>
-                <h4>Cálculo de Rutas Malditas</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-map-pin"></i> Usa coordenadas polares y cartesianas</p>
-                    <p><i class="fas fa-arrow-right"></i> Calcula distancias y ángulos</p>
-                    <p><i class="fas fa-sync"></i> Transforma entre sistemas</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔮 Ejercicio en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -821,7 +759,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

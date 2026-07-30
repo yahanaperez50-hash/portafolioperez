@@ -690,47 +690,6 @@
                 Venta de boletos de bus con descuento por calidad A y cantidad mayor a 4.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Angelito Azules -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-bus"></i></div>
-                
-                <h4>Angelito Azules</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-ticket-alt"></i> Venta de boletos de bus</p>
-                    <p><i class="fas fa-star"></i> Descuento por calidad A</p>
-                    <p><i class="fas fa-calculator"></i> Descuento por cantidad mayor a 4</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🚌 Sistema de Venta de Boletos en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Próximamente -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                Ejercicio 2
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-percent"></i></div>
-                
-                <h4>Sistema de Promociones</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-tags"></i> Calcula descuentos automáticos</p>
-                    <p><i class="fas fa-users"></i> Promociones por cantidad</p>
-                    <p><i class="fas fa-crown"></i> Beneficios por calidad</p>
-                </div>
-                <a href="#" class="btn-ejecutar" >
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -765,7 +724,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

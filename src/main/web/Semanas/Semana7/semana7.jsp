@@ -701,45 +701,6 @@
                 Capitaliza nombres utilizando métodos como <strong>split</strong>, <strong>substring</strong> y <strong>toUpperCase</strong>.
             </p>
         </section>
-
-        <!-- ====== EJERCICIOS ====== -->
-        <div class="ejercicios-grid animate-on-scroll">
-            <!-- Ejercicio 1: Analizador de Nombres -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                 Ejercicio 1
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-user-edit"></i></div>                
-                <h4>Analizador de Nombres</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-cut"></i> Usa <span class="tag">split</span> para dividir nombres</p>
-                    <p><i class="fas fa-vector-square"></i> Usa <span class="tag">substring</span> para extraer partes</p>
-                    <p><i class="fas fa-arrow-up"></i> Usa <span class="tag">toUpperCase</span> para capitalizar</p>
-                </div>
-                <a href="#" class="btn-ejecutar" onclick="alert('🔤 Analizador de Nombres en desarrollo...')">
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-
-            <!-- Ejercicio 2: Próximamente -->
-            <div class="ejercicio-item">
-                <div class="week-badge-large" align="center">
-                 Ejercicio 5
-                </div>
-                <div class="ejercicio-icon"><i class="fas fa-code"></i></div>                
-                <h4>Manipulación Avanzada</h4>
-                <div class="detalles">
-                    <p><i class="fas fa-sort-alpha-up"></i> Ordena y formatea textos</p>
-                    <p><i class="fas fa-search"></i> Búsqueda y extracción</p>
-                    <p><i class="fas fa-merge"></i> Combinación y transformación</p>
-                </div>
-                <a href="#" class="btn-ejecutar " >
-                    <i class="fas fa-play"></i> Resolver
-                </a>
-            </div>
-        </div>
-
-        <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
                 <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
@@ -830,7 +791,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="../index.jsp" class="btn-volver">
+            <a href="../../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
             </a>
             <a href="../../index.jsp" class="btn-volver">

@@ -813,10 +813,7 @@
         </section>
 
         <div class="project-buttons animate-on-scroll">
-            <a href="#" class="btn-ingresar" onclick="alert('🧪 Los ejercicios prácticos estarán disponibles próximamente...')">
-                <i class="fas fa-sign-in-alt"></i> Iniciar Entrenamiento
-            </a>
-            <a href="#" class="btn-manual" onclick="alert('📚 El manual de entrenamiento está en preparación...')">
+            <a href="../../Manuales/Manual01.pdf" class="btn-manual">
                 <i class="fas fa-book"></i> Manual
             </a>
             <a href="../../index.jsp" class="btn-volver">
