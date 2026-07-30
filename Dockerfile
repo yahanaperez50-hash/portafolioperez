@@ -4,7 +4,7 @@ FROM tomcat:9.0-jdk17-temurin
 RUN rm -rf /usr/local/tomcat/webapps/ROOT
 
 # Copia el proyecto (carpeta web/) como la app raíz
-COPY web/ /usr/local/tomcat/webapps/ROOT/
+COPY src/main/web/ /usr/local/tomcat/webapps/ROOT/
 
 EXPOSE 8080
 
