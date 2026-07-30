@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 02 · Serie Fraccionaria | Davila Samaniego</title>
+    <title>Ejercicio 02 · Serie Fraccionaria | Shirley Yahana Pérez Ramos</title>
     <!-- ====== FUENTES MODERNAS ====== -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -733,7 +733,7 @@
         <!-- ====== FOOTER ====== -->
         <div class="footer-pagina">
             <span class="mark">
-                <i class="fas fa-terminal"></i> // Davila Samaniego · Programación Web <i class="fas fa-terminal"></i>
+                <i class="fas fa-terminal"></i> // Shirley Yahana Pérez Ramos · Programación Web <i class="fas fa-terminal"></i>
             </span>
         </div>
 

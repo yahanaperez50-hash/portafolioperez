@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 02 · Sistema Anti-Overflow | Davila Samaniego</title>
+    <title>Ejercicio 02 · Sistema Anti-Overflow | Shirley Yahana Pérez Ramos</title>
     
     <!-- ====== FUENTES MODERNAS ====== -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -933,7 +933,7 @@
 
         <!-- ====== FOOTER ====== -->
         <footer class="footer-tech">
-            <p><i class="fas fa-code"></i> // Davila Samaniego · Programación Web</p>
+            <p><i class="fas fa-code"></i> // Shirley Yahana Pérez Ramos · Programación Web</p>
             <p><span class="mark">// Diseño &amp; Desarrollo · IESTP</span></p>
         </footer>
 

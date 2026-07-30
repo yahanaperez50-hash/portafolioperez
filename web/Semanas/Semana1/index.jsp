@@ -787,6 +787,95 @@
         </section>
 
         <!-- ====== BOTONES DE ACCIÓN ====== -->
+                <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
+        <section class="info-card animate-on-scroll">
+            <div class="card-icon">
+                <i class="fas fa-star"></i>
+            </div>
+            <h2>🎯 Ejercicios Adicionales</h2>
+            <div class="ejercicios-grid" style="margin-top:20px;">
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-code"></i></div>
+                <h4>Ejercicio 01 · Rectángulo</h4>
+                <a href="ejercicio01.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-square-root-alt"></i></div>
+                <h4>Ejercicio 02 · Círculo</h4>
+                <a href="ejercicio02.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-calculator"></i></div>
+                <h4>Ejercicio 03 · Rombo</h4>
+                <a href="ejercicio03.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-terminal"></i></div>
+                <h4>Ejercicio 04 · Cilindro</h4>
+                <a href="ejercicio04.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-microchip"></i></div>
+                <h4>Ejercicio 05 · Cubo</h4>
+                <a href="ejercicio05.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-cogs"></i></div>
+                <h4>Ejercicio 06 · División Entera</h4>
+                <a href="ejercicio06.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-flask"></i></div>
+                <h4>Ejercicio 07 · Número Invertido</h4>
+                <a href="ejercicio07.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-puzzle-piece"></i></div>
+                <h4>Ejercicio 08 · Conversión de Tiempo</h4>
+                <a href="ejercicio08.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-brain"></i></div>
+                <h4>Ejercicio 09 · Reparto de Dinero</h4>
+                <a href="ejercicio09.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-hashtag"></i></div>
+                <h4>Ejercicio 10 · Gastos de Feria</h4>
+                <a href="ejercicio10.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+            </div>
+        </section>
+
         <div class="project-buttons animate-on-scroll">
             <a href="#" class="btn-ingresar" onclick="alert('🧪 Los ejercicios prácticos estarán disponibles próximamente...')">
                 <i class="fas fa-sign-in-alt"></i> Iniciar Entrenamiento

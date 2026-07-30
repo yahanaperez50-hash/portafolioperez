@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 07 · Número Invertido | Davila Samaniego</title>
+    <title>Ejercicio 07 · Número Invertido | Shirley Yahana Pérez Ramos</title>
     
     <!-- ====== FUENTES MODERNAS ====== -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -474,7 +474,7 @@
         <% } %>
 
         <div class="footer-pagina">
-            <span class="mark">// Davila Samaniego · Programación Web</span>
+            <span class="mark">// Shirley Yahana Pérez Ramos · Programación Web</span>
         </div>
     </div>
 

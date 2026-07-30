@@ -740,6 +740,95 @@
         </div>
 
         <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
+                <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
+        <section class="info-card animate-on-scroll">
+            <div class="card-icon">
+                <i class="fas fa-star"></i>
+            </div>
+            <h2>🎯 Ejercicios Adicionales</h2>
+            <div class="ejercicios-grid" style="margin-top:20px;">
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-code"></i></div>
+                <h4>Ejercicio 01 · Contador de Vocales</h4>
+                <a href="ejercicio01.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-square-root-alt"></i></div>
+                <h4>Ejercicio 02 · Inversor de Cadenas</h4>
+                <a href="ejercicio02.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-calculator"></i></div>
+                <h4>Ejercicio 03 · Validador de Correos</h4>
+                <a href="ejercicio03.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-terminal"></i></div>
+                <h4>Ejercicio 04 · Enmascarador de Tarjetas</h4>
+                <a href="ejercicio04.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-microchip"></i></div>
+                <h4>Ejercicio 05 · Analizador de Nombres</h4>
+                <a href="ejercicio05.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-cogs"></i></div>
+                <h4>Ejercicio 06 · Detector de Palíndromos</h4>
+                <a href="ejercicio06.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-flask"></i></div>
+                <h4>Ejercicio 07 · Censor de Palabras</h4>
+                <a href="ejercicio07.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-puzzle-piece"></i></div>
+                <h4>Ejercicio 08 · Extractor de Dominios</h4>
+                <a href="ejercicio08.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-brain"></i></div>
+                <h4>Ejercicio 09 · Limpiador de Formularios</h4>
+                <a href="ejercicio09.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-hashtag"></i></div>
+                <h4>Ejercicio 10 · Contador de Palabras</h4>
+                <a href="ejercicio10.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+            </div>
+        </section>
+
         <div class="project-buttons animate-on-scroll">
             <a href="../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas

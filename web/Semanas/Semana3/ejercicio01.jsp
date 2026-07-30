@@ -3,7 +3,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Ejercicio 01 - Descuento 11% | Jhon Contreras</title>
+    <title>Ejercicio 01 - Descuento 11% | Shirley Yahana Pérez Ramos</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
@@ -85,7 +85,7 @@
         </div>
         <% } %>
         <div class="footer-pagina">
-            <p><i class="fas fa-code"></i> Desarrollado por Jhon Contreras</p>
+            <p><i class="fas fa-code"></i> Desarrollado por Shirley Yahana Pérez Ramos</p>
             <p>Diseno y Programacion Web - IESTP</p>
         </div>
     </div>

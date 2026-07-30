@@ -795,6 +795,31 @@
         </div>
 
         <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
+                <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
+        <section class="info-card animate-on-scroll">
+            <div class="card-icon">
+                <i class="fas fa-star"></i>
+            </div>
+            <h2>🎯 Ejercicios Adicionales</h2>
+            <div class="ejercicios-grid" style="margin-top:20px;">
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-code"></i></div>
+                <h4>Ejercicio 01 · Interés Compuesto</h4>
+                <a href="ejercicio01.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-square-root-alt"></i></div>
+                <h4>Ejercicio 02 · Distancia Euclidiana</h4>
+                <a href="ejercicio02.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+            </div>
+        </section>
+
         <div class="project-buttons animate-on-scroll">
             <a href="../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas

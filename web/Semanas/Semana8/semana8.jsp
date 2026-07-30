@@ -759,6 +759,23 @@
         </div>
 
         <!-- ====== BOTONES DE NAVEGACIÓN ====== -->
+                <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
+        <section class="info-card animate-on-scroll">
+            <div class="card-icon">
+                <i class="fas fa-star"></i>
+            </div>
+            <h2>🎯 Ejercicios Adicionales</h2>
+            <div class="ejercicios-grid" style="margin-top:20px;">
+            <div class="ejercicio-item">
+                <div class="ejercicio-icon"><i class="fas fa-code"></i></div>
+                <h4>Semana 08 · Ejercicios Math</h4>
+                <a href="ejercicios.jsp" class="btn-ejecutar">
+                    <i class="fas fa-play"></i> Ejecutar
+                </a>
+            </div>
+            </div>
+        </section>
+
         <div class="project-buttons animate-on-scroll">
             <a href="../index.jsp" class="btn-volver">
                 <i class="fas fa-arrow-left"></i> Volver a Semanas
