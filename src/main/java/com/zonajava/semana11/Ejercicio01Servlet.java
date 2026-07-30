@@ -1,11 +1,14 @@
 package com.zonajava.semana11;
 
+import jakarta.servlet.annotation.WebServlet;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
+@WebServlet("/Semanas/Semana11/calcular01")
 public class Ejercicio01Servlet extends HttpServlet {
 
     @Override
@@ -23,7 +26,7 @@ public class Ejercicio01Servlet extends HttpServlet {
             
             if (capital < 0 || tasa < 0 || tiempo < 0) {
                 request.setAttribute("error", "Los valores no pueden ser negativos. ¡Ni la deuda maldita permite números negativos!");
-                request.getRequestDispatcher("/Semanas/semana11/ejercicio01.jsp").forward(request, response);
+                request.getRequestDispatcher("/Semanas/Semana11/ejercicio01.jsp").forward(request, response);
                 return;
             }
             
@@ -52,6 +55,6 @@ public class Ejercicio01Servlet extends HttpServlet {
             request.setAttribute("error", "Ingresa números válidos en todos los campos. ¡El dinero no entiende letras!");
         }
         
-        request.getRequestDispatcher("/Semanas/semana11/ejercicio01.jsp").forward(request, response);
+        request.getRequestDispatcher("/Semanas/Semana11/ejercicio01.jsp").forward(request, response);
     }
 }

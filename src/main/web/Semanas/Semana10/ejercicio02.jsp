@@ -871,7 +871,7 @@
                     </p>
                 </div>
                 <div class="carta-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana10/calcular02" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana10/calcular02" method="POST">
                         <div class="form-group">
                             <label for="numero"><i class="fas fa-hashtag"></i> Número entero</label>
                             <input type="number" id="numero" name="numero"

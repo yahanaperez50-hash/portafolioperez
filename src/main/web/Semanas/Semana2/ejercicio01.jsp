@@ -460,7 +460,7 @@
             </div>
         </div>
 
-        <form action="${pageContext.request.contextPath}/Semanas/semana02/calcular01" method="POST">
+        <form action="${pageContext.request.contextPath}/Semanas/Semana2/calcular01" method="POST">
             <div class="form-group">
                 <label for="precio">
                     <i class="fas fa-tag"></i> Precio del producto (S/)

@@ -924,7 +924,7 @@
                     </p>
                 </div>
                 <div class="carta-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana11/calcular02" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana11/calcular02" method="POST">
                         <div class="puntos-row">
                             <div class="punto-grupo">
                                 <div class="punto-titulo"><i class="fas fa-map-marker-alt"></i> Punto P₁</div>

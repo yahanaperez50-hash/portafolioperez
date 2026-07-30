@@ -1,11 +1,14 @@
 package com.zonajava.semana09;
 
+import jakarta.servlet.annotation.WebServlet;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
+@WebServlet("/Semanas/Semana9/calcular")
 public class EjerciciosServlet extends HttpServlet {
 
     @Override

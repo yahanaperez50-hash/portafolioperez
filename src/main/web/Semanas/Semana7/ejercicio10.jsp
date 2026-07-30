@@ -582,7 +582,7 @@
         </div>
 
         <!-- ====== FORMULARIO ====== -->
-        <form action="${pageContext.request.contextPath}/Semanas/semana02/calcular10" method="POST">
+        <form action="${pageContext.request.contextPath}/Semanas/Semana7/calcular10" method="POST">
 
             <div class="form-group">
                 <label for="parrafo">

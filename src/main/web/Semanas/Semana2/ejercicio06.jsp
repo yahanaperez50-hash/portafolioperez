@@ -634,7 +634,7 @@
         </div>
 
         <!-- ====== FORMULARIO ====== -->
-        <form action="${pageContext.request.contextPath}/Semanas/semana02/calcular06" method="POST">
+        <form action="${pageContext.request.contextPath}/Semanas/Semana2/calcular06" method="POST">
             <div class="form-group">
                 <label for="horas">
                     <i class="fas fa-clock"></i> Horas trabajadas

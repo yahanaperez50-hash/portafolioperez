@@ -628,7 +628,7 @@
         </div>
 
         <!-- ====== FORMULARIO ====== -->
-        <form action="${pageContext.request.contextPath}/Semanas/semana02/calcular05" method="POST">
+        <form action="${pageContext.request.contextPath}/Semanas/Semana2/calcular05" method="POST">
             <div class="form-group">
                 <label for="ventas">
                     <i class="fas fa-chart-line"></i> Importe total vendido (S/)

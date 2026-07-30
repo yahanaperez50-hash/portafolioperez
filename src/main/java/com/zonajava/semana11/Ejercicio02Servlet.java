@@ -1,11 +1,14 @@
 package com.zonajava.semana11;
 
+import jakarta.servlet.annotation.WebServlet;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
+@WebServlet("/Semanas/Semana11/calcular02")
 public class Ejercicio02Servlet extends HttpServlet {
 
     @Override
@@ -52,6 +55,6 @@ public class Ejercicio02Servlet extends HttpServlet {
             request.setAttribute("error", "Ingresa números válidos en todas las coordenadas. ¡Las coordenadas malditas deben ser numéricas!");
         }
         
-        request.getRequestDispatcher("/Semanas/semana11/ejercicio02.jsp").forward(request, response);
+        request.getRequestDispatcher("/Semanas/Semana11/ejercicio02.jsp").forward(request, response);
     }
 }

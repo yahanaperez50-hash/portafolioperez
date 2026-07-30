@@ -611,7 +611,7 @@
         </div>
 
         <!-- ====== FORMULARIO ====== -->
-        <form action="${pageContext.request.contextPath}/Semanas/semana02/calcular04" method="POST">
+        <form action="${pageContext.request.contextPath}/Semanas/Semana2/calcular04" method="POST">
             <div class="form-group">
                 <label for="donacion">
                     <i class="fas fa-hand-holding-heart"></i> Monto de la donación (S/)

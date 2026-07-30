@@ -1,5 +1,7 @@
 package com.zonajava.semana06;
 
+import jakarta.servlet.annotation.WebServlet;
+
 import java.io.IOException;
 import java.text.DecimalFormat;
 import jakarta.servlet.ServletException;
@@ -7,6 +9,7 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
+@WebServlet("/Semanas/Semana6/calcular01")
 public class Ejercicio01Servlet extends HttpServlet {
     
     @Override

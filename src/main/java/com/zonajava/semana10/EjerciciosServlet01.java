@@ -1,11 +1,14 @@
 package com.zonajava.semana10;
 
+import jakarta.servlet.annotation.WebServlet;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
+@WebServlet("/Semanas/Semana10/calcular01")
 public class EjerciciosServlet01 extends HttpServlet {
 
     @Override
@@ -43,6 +46,6 @@ public class EjerciciosServlet01 extends HttpServlet {
         }
         
         // RUTA ABSOLUTA para evitar problemas de contexto
-        request.getRequestDispatcher("/Semanas/semana10/ejercicio01.jsp").forward(request, response);
+        request.getRequestDispatcher("/Semanas/Semana10/ejercicio01.jsp").forward(request, response);
     }
 }

@@ -857,7 +857,7 @@
                     </p>
                 </div>
                 <div class="carta-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana10/calcular01" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana10/calcular01" method="POST">
                         <div class="form-group">
                             <label for="grados"><i class="fas fa-ruler-angle"></i> Ángulo en grados</label>
                             <input type="number" id="grados" name="grados" step="any"

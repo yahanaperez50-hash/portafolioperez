@@ -851,7 +851,7 @@
                     </p>
                 </div>
                 <div class="card-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana08/calcular" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana8/calcular" method="POST">
                         <input type="hidden" name="ejercicio" value="1">
                         <div class="form-group">
                             <label for="radio"><i class="fas fa-ruler"></i> Radio</label>
@@ -894,7 +894,7 @@
                     </p>
                 </div>
                 <div class="card-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana08/calcular" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana8/calcular" method="POST">
                         <input type="hidden" name="ejercicio" value="2">
                         <div class="catetos-row">
                             <div class="form-group">

@@ -1,5 +1,7 @@
 package com.zonajava.semana10;
 
+import jakarta.servlet.annotation.WebServlet;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
@@ -8,6 +10,7 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
+@WebServlet("/Semanas/Semana10/calcular02")
 public class EjerciciosServlet02 extends HttpServlet {
 
     @Override
@@ -18,7 +21,13 @@ public class EjerciciosServlet02 extends HttpServlet {
         
         try {
             int numero = Integer.parseInt(numeroStr);
-            
+
+            if (numero == -1 || numero == 0 || numero == 1) {
+                request.setAttribute("error", "Elige un número distinto de -1, 0 o 1: esas potencias nunca desbordan y el cálculo no terminaría nunca.");
+                request.getRequestDispatcher("/Semanas/Semana10/ejercicio02.jsp").forward(request, response);
+                return;
+            }
+
             List<String> secuencia = new ArrayList<>();
             int potencia = 1;
             long valorActual = numero;
@@ -61,6 +70,6 @@ public class EjerciciosServlet02 extends HttpServlet {
         }
         
         // RUTA ABSOLUTA para evitar problemas de contexto
-        request.getRequestDispatcher("/Semanas/semana10/ejercicio02.jsp").forward(request, response);
+        request.getRequestDispatcher("/Semanas/Semana10/ejercicio02.jsp").forward(request, response);
     }
 }

@@ -915,7 +915,7 @@
                     </p>
                 </div>
                 <div class="carta-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana09/calcular" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana9/calcular" method="POST">
                         <input type="hidden" name="ejercicio" value="1">
                         <div class="form-group">
                             <label for="caras"><i class="fas fa-dice"></i> Número de caras</label>
@@ -965,7 +965,7 @@
                     </p>
                 </div>
                 <div class="carta-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana09/calcular" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana9/calcular" method="POST">
                         <input type="hidden" name="ejercicio" value="2">
                         <div class="coeficientes-row">
                             <div class="form-group">

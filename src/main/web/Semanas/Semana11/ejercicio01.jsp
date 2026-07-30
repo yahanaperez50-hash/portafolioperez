@@ -869,7 +869,7 @@
                     </p>
                 </div>
                 <div class="carta-body">
-                    <form action="${pageContext.request.contextPath}/Semanas/semana11/calcular01" method="POST">
+                    <form action="${pageContext.request.contextPath}/Semanas/Semana11/calcular01" method="POST">
                         <div class="coeficientes-row">
                             <div class="form-group">
                                 <label for="capital"><i class="fas fa-dollar-sign"></i> Capital (P)</label>
