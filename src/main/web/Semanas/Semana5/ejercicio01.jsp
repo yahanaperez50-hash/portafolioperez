@@ -16,25 +16,25 @@
            ROOT · TEMA DARK TECH
            ============================================================ */
         :root {
-            --bg-primary: #0b0d10;
-            --bg-secondary: #13171c;
-            --bg-card: #1a1f26;
-            --bg-code: #0f1217;
-            --text-primary: #e6edf5;
-            --text-secondary: #9aaec5;
-            --text-muted: #6b7e94;
-            --accent-cyan: #00d4ff;
-            --accent-purple: #a855f7;
+            --bg-primary: #0a0a1a;
+            --bg-secondary: #120f1f;
+            --bg-card: #1a1030;
+            --bg-code: #12081f;
+            --text-primary: #f8f0fc;
+            --text-secondary: #b8a0c8;
+            --text-muted: #6a5a7a;
+            --accent-cyan: #f72585;
+            --accent-purple: #7209b7;
             --accent-green: #10b981;
             --accent-red: #ef4444;
             --accent-orange: #fb923c;
             --accent-pink: #ec4899;
             --accent-yellow: #facc15;
-            --accent-blue: #3b82f6;
+            --accent-blue: #b5179e;
             --border-subtle: rgba(255, 255, 255, 0.05);
-            --border-hover: rgba(0, 212, 255, 0.25);
+            --border-hover: rgba(247, 37, 133, 0.25);
             --shadow-card: 0 12px 40px rgba(0, 0, 0, 0.6);
-            --shadow-glow: 0 0 40px rgba(0, 212, 255, 0.08);
+            --shadow-glow: 0 0 40px rgba(247, 37, 133, 0.08);
             --radius: 16px;
             --radius-sm: 10px;
             --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -72,8 +72,8 @@
             z-index: 0;
             pointer-events: none;
             background:
-                radial-gradient(ellipse at 30% 30%, rgba(0, 212, 255, 0.03) 0%, transparent 55%),
-                radial-gradient(ellipse at 70% 70%, rgba(168, 85, 247, 0.02) 0%, transparent 50%),
+                radial-gradient(ellipse at 30% 30%, rgba(247, 37, 133, 0.03) 0%, transparent 55%),
+                radial-gradient(ellipse at 70% 70%, rgba(114, 9, 183, 0.02) 0%, transparent 50%),
                 var(--bg-primary);
         }
 
@@ -100,7 +100,7 @@
             width: 500px;
             height: 500px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(0, 212, 255, 0.015) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(247, 37, 133, 0.015) 0%, transparent 70%);
             top: -150px;
             left: -150px;
             animation: pulseGlow 12s ease-in-out infinite alternate;
@@ -127,7 +127,7 @@
             margin-bottom: 24px;
             padding: 6px 14px;
             border-radius: 40px;
-            background: rgba(19, 23, 28, 0.5);
+            background: rgba(18, 15, 31, 0.5);
             border: 1px solid var(--border-subtle);
         }
 
@@ -169,8 +169,8 @@
             font-family: var(--font-mono);
             font-size: 0.6rem;
             color: var(--accent-cyan);
-            background: rgba(0, 212, 255, 0.04);
-            border: 1px solid rgba(0, 212, 255, 0.08);
+            background: rgba(247, 37, 133, 0.04);
+            border: 1px solid rgba(247, 37, 133, 0.08);
             padding: 4px 14px;
             border-radius: 40px;
             letter-spacing: 2px;
@@ -324,7 +324,7 @@
 
         .form-group input:focus {
             border-color: var(--accent-cyan);
-            box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.04);
+            box-shadow: 0 0 0 3px rgba(247, 37, 133, 0.04);
         }
 
         .form-group input::placeholder {
@@ -339,7 +339,7 @@
             border: none;
             border-radius: var(--radius-sm);
             background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
-            color: #0b0d10;
+            color: #0a0a1a;
             font-weight: 700;
             font-size: 0.85rem;
             font-family: var(--font-sans);
@@ -355,7 +355,7 @@
 
         .btn-calcular:hover {
             transform: translateY(-2px);
-            box-shadow: 0 0 40px rgba(0, 212, 255, 0.15);
+            box-shadow: 0 0 40px rgba(247, 37, 133, 0.15);
         }
 
         .btn-calcular:active {
@@ -452,8 +452,8 @@
         }
 
         .result-total {
-            background: linear-gradient(135deg, rgba(0, 212, 255, 0.06), rgba(168, 85, 247, 0.06));
-            border: 1px solid rgba(0, 212, 255, 0.12);
+            background: linear-gradient(135deg, rgba(247, 37, 133, 0.06), rgba(114, 9, 183, 0.06));
+            border: 1px solid rgba(247, 37, 133, 0.12);
             border-radius: var(--radius-sm);
             padding: 14px 18px;
             margin-top: 10px;
@@ -603,8 +603,20 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="../../assets/css/theme.css">
 </head>
-<body>
+<body class="has-site-topbar has-site-footer">
+    <nav class="site-topbar">
+        <a href="../../index.jsp" class="site-logo"><i class="fas fa-hat-wizard"></i> Shirley.dev</a>
+        <div class="site-crumbs">
+            <a href="../../index.jsp"><i class="fas fa-home"></i><span class="crumb-label">Portafolio</span></a>
+            <span class="sep">/</span>
+            <a href="semana5.jsp"><i class="fas fa-hat-wizard"></i><span class="crumb-label">Semana 5</span></a>
+            <span class="sep">/</span>
+            <span class="current">Ejercicio 01</span>
+        </div>
+    </nav>
+    
 
     <!-- ============================================================
     FONDO CON PATRÓN DE CÓDIGO
@@ -723,5 +735,9 @@
 
     </div>
 
+
+    <footer class="site-footer">
+        ✨ Semana 5 · Shirley Yahana Pérez Ramos · <a href="../../index.jsp">Ver portafolio completo</a> ✨
+    </footer>
 </body>
 </html>

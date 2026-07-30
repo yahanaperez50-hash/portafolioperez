@@ -644,8 +644,18 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="../../assets/css/theme.css">
 </head>
-<body>
+<body class="has-site-topbar has-site-footer">
+    <nav class="site-topbar">
+        <a href="../../index.jsp" class="site-logo"><i class="fas fa-hat-wizard"></i> Shirley.dev</a>
+        <div class="site-crumbs">
+            <a href="../../index.jsp"><i class="fas fa-home"></i><span class="crumb-label">Portafolio</span></a>
+            <span class="sep">/</span>
+            <span class="current"><i class="fas fa-hat-wizard"></i> Semana 4</span>
+        </div>
+    </nav>
+    
 
     <!-- ====== MENÚ DE NAVEGACIÓN ====== -->
     <nav class="navbar">
@@ -868,5 +878,9 @@
 
         console.log('✨ Semana 04 - Ejercicios Java cargada correctamente ✨');
     </script>
+
+    <footer class="site-footer">
+        ✨ Semana 4 · Shirley Yahana Pérez Ramos · <a href="../../index.jsp">Ver portafolio completo</a> ✨
+    </footer>
 </body>
 </html>

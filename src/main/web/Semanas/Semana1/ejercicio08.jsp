@@ -19,25 +19,25 @@
            ROOT · TEMA DARK TECH
            ============================================================ */
         :root {
-            --bg-primary: #0b0d10;
-            --bg-secondary: #13171c;
-            --bg-card: #1a1f26;
-            --bg-code: #0f1217;
+            --bg-primary: #0a0a1a;
+            --bg-secondary: #120f1f;
+            --bg-card: #1a1030;
+            --bg-code: #12081f;
 
-            --text-primary: #e6edf5;
-            --text-secondary: #9aaec5;
-            --text-muted: #6b7e94;
+            --text-primary: #f8f0fc;
+            --text-secondary: #b8a0c8;
+            --text-muted: #6a5a7a;
 
-            --accent-cyan: #00d4ff;
-            --accent-purple: #a855f7;
+            --accent-cyan: #f72585;
+            --accent-purple: #7209b7;
             --accent-green: #10b981;
             --accent-red: #ef4444;
 
             --border-subtle: rgba(255, 255, 255, 0.05);
-            --border-hover: rgba(0, 212, 255, 0.25);
+            --border-hover: rgba(247, 37, 133, 0.25);
 
             --shadow-card: 0 12px 40px rgba(0, 0, 0, 0.6);
-            --shadow-glow: 0 0 40px rgba(0, 212, 255, 0.08);
+            --shadow-glow: 0 0 40px rgba(247, 37, 133, 0.08);
 
             --radius: 16px;
             --radius-sm: 10px;
@@ -78,8 +78,8 @@
             z-index: 0;
             pointer-events: none;
             background: 
-                radial-gradient(ellipse at 20% 50%, rgba(0, 212, 255, 0.03) 0%, transparent 60%),
-                radial-gradient(ellipse at 80% 20%, rgba(168, 85, 247, 0.02) 0%, transparent 50%),
+                radial-gradient(ellipse at 20% 50%, rgba(247, 37, 133, 0.03) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(114, 9, 183, 0.02) 0%, transparent 50%),
                 var(--bg-primary);
         }
         .bg-container .grid {
@@ -108,7 +108,7 @@
             margin-bottom: 28px;
             padding: 8px 16px;
             border-radius: 40px;
-            background: rgba(19, 23, 28, 0.5);
+            background: rgba(18, 15, 31, 0.5);
             border: 1px solid var(--border-subtle);
         }
         .back-link:hover {
@@ -147,8 +147,8 @@
             font-family: var(--font-mono);
             font-size: 0.65rem;
             color: var(--accent-cyan);
-            background: rgba(0, 212, 255, 0.04);
-            border: 1px solid rgba(0, 212, 255, 0.08);
+            background: rgba(247, 37, 133, 0.04);
+            border: 1px solid rgba(247, 37, 133, 0.08);
             padding: 4px 14px;
             border-radius: 40px;
             letter-spacing: 2px;
@@ -245,7 +245,7 @@
         }
         .form-group input:focus {
             border-color: var(--accent-cyan);
-            box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.04);
+            box-shadow: 0 0 0 3px rgba(247, 37, 133, 0.04);
         }
         .form-group input::placeholder {
             color: var(--text-muted);
@@ -259,7 +259,7 @@
             border: none;
             border-radius: var(--radius-sm);
             background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
-            color: #0b0d10;
+            color: #0a0a1a;
             font-weight: 700;
             font-size: 0.9rem;
             font-family: var(--font-sans);
@@ -272,7 +272,7 @@
         }
         .btn-calcular:hover {
             transform: translateY(-2px);
-            box-shadow: 0 0 40px rgba(0, 212, 255, 0.15);
+            box-shadow: 0 0 40px rgba(247, 37, 133, 0.15);
         }
         .btn-calcular:active {
             transform: translateY(0);
@@ -309,7 +309,7 @@
             align-items: center;
             padding: 8px 16px;
             border-radius: var(--radius-sm);
-            background: rgba(0, 212, 255, 0.02);
+            background: rgba(247, 37, 133, 0.02);
             border: 1px solid var(--border-subtle);
             min-width: 70px;
         }
@@ -414,8 +414,20 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="../../assets/css/theme.css">
 </head>
-<body>
+<body class="has-site-topbar has-site-footer">
+    <nav class="site-topbar">
+        <a href="../../index.jsp" class="site-logo"><i class="fas fa-hat-wizard"></i> Shirley.dev</a>
+        <div class="site-crumbs">
+            <a href="../../index.jsp"><i class="fas fa-home"></i><span class="crumb-label">Portafolio</span></a>
+            <span class="sep">/</span>
+            <a href="index.jsp"><i class="fas fa-hat-wizard"></i><span class="crumb-label">Semana 1</span></a>
+            <span class="sep">/</span>
+            <span class="current">Ejercicio 08</span>
+        </div>
+    </nav>
+    
 
     <!-- ============================================================
     FONDO
@@ -503,5 +515,9 @@
         </div>
     </div>
 
+
+    <footer class="site-footer">
+        ✨ Semana 1 · Shirley Yahana Pérez Ramos · <a href="../../index.jsp">Ver portafolio completo</a> ✨
+    </footer>
 </body>
 </html>

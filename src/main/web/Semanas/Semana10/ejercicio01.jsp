@@ -19,23 +19,23 @@
            ROOT · TEMA DARK TECH
            ============================================================ */
         :root {
-            --bg-primary: #0b0d10;
-            --bg-secondary: #13171c;
-            --bg-card: #1a1f26;
-            --bg-code: #0f1217;
-            --text-primary: #e6edf5;
-            --text-secondary: #9aaec5;
-            --text-muted: #6b7e94;
-            --accent-cyan: #00d4ff;
-            --accent-purple: #a855f7;
+            --bg-primary: #0a0a1a;
+            --bg-secondary: #120f1f;
+            --bg-card: #1a1030;
+            --bg-code: #12081f;
+            --text-primary: #f8f0fc;
+            --text-secondary: #b8a0c8;
+            --text-muted: #6a5a7a;
+            --accent-cyan: #f72585;
+            --accent-purple: #7209b7;
             --accent-green: #10b981;
             --accent-red: #ef4444;
             --accent-orange: #fb923c;
             --accent-gold: #facc15;
             --border-subtle: rgba(255, 255, 255, 0.05);
-            --border-hover: rgba(0, 212, 255, 0.25);
+            --border-hover: rgba(247, 37, 133, 0.25);
             --shadow-card: 0 12px 40px rgba(0, 0, 0, 0.6);
-            --shadow-glow: 0 0 40px rgba(0, 212, 255, 0.08);
+            --shadow-glow: 0 0 40px rgba(247, 37, 133, 0.08);
             --radius: 16px;
             --radius-sm: 10px;
             --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -70,8 +70,8 @@
             z-index: 0;
             pointer-events: none;
             background: 
-                radial-gradient(ellipse at 20% 50%, rgba(0, 212, 255, 0.03) 0%, transparent 60%),
-                radial-gradient(ellipse at 80% 20%, rgba(168, 85, 247, 0.02) 0%, transparent 50%),
+                radial-gradient(ellipse at 20% 50%, rgba(247, 37, 133, 0.03) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(114, 9, 183, 0.02) 0%, transparent 50%),
                 var(--bg-primary);
         }
 
@@ -107,7 +107,7 @@
 
         .tech-sidebar:hover {
             width: 200px;
-            background: rgba(19, 23, 28, 0.98);
+            background: rgba(18, 15, 31, 0.98);
             backdrop-filter: blur(10px);
         }
 
@@ -158,7 +158,7 @@
         }
 
         .nav-item:hover {
-            background: rgba(0, 212, 255, 0.04);
+            background: rgba(247, 37, 133, 0.04);
             color: var(--accent-cyan);
         }
 
@@ -167,7 +167,7 @@
         }
 
         .nav-item.active {
-            background: rgba(0, 212, 255, 0.06);
+            background: rgba(247, 37, 133, 0.06);
             color: var(--accent-cyan);
             border-left: 2px solid var(--accent-cyan);
         }
@@ -219,7 +219,7 @@
             align-items: center;
             gap: 10px;
             padding: 10px 20px;
-            background: rgba(19, 23, 28, 0.8);
+            background: rgba(18, 15, 31, 0.8);
             border: 1px solid var(--border-subtle);
             border-radius: 40px;
             color: var(--text-secondary);
@@ -234,7 +234,7 @@
             border-color: var(--accent-cyan);
             color: var(--accent-cyan);
             transform: translateX(-3px);
-            box-shadow: 0 0 30px rgba(0, 212, 255, 0.05);
+            box-shadow: 0 0 30px rgba(247, 37, 133, 0.05);
         }
 
         /* ============================================================
@@ -275,8 +275,8 @@
             align-items: center;
             gap: 8px;
             padding: 6px 18px;
-            background: rgba(0, 212, 255, 0.04);
-            border: 1px solid rgba(0, 212, 255, 0.08);
+            background: rgba(247, 37, 133, 0.04);
+            border: 1px solid rgba(247, 37, 133, 0.08);
             border-radius: 40px;
             color: var(--accent-cyan);
             font-family: var(--font-mono);
@@ -416,7 +416,7 @@
         }
 
         .icono-trig {
-            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(168, 85, 247, 0.05));
+            background: linear-gradient(135deg, rgba(247, 37, 133, 0.1), rgba(114, 9, 183, 0.05));
             color: var(--accent-cyan);
         }
 
@@ -488,7 +488,7 @@
 
         .form-group input:focus {
             border-color: var(--accent-cyan);
-            box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.04);
+            box-shadow: 0 0 0 3px rgba(247, 37, 133, 0.04);
         }
 
         .form-group input::placeholder {
@@ -515,12 +515,12 @@
 
         .btn-trig {
             background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
-            color: #0b0d10;
+            color: #0a0a1a;
         }
 
         .btn-trig:hover {
             transform: translateY(-2px);
-            box-shadow: 0 0 40px rgba(0, 212, 255, 0.15);
+            box-shadow: 0 0 40px rgba(247, 37, 133, 0.15);
         }
 
         .btn-trig:active {
@@ -553,8 +553,8 @@
         }
 
         .res-trig {
-            background: rgba(0, 212, 255, 0.04);
-            border: 1px solid rgba(0, 212, 255, 0.08);
+            background: rgba(247, 37, 133, 0.04);
+            border: 1px solid rgba(247, 37, 133, 0.08);
         }
 
         .radianes-info {
@@ -779,8 +779,20 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="../../assets/css/theme.css">
 </head>
-<body>
+<body class="has-site-topbar has-site-footer">
+    <nav class="site-topbar">
+        <a href="../../index.jsp" class="site-logo"><i class="fas fa-hat-wizard"></i> Shirley.dev</a>
+        <div class="site-crumbs">
+            <a href="../../index.jsp"><i class="fas fa-home"></i><span class="crumb-label">Portafolio</span></a>
+            <span class="sep">/</span>
+            <a href="semana10.jsp"><i class="fas fa-hat-wizard"></i><span class="crumb-label">Semana 10</span></a>
+            <span class="sep">/</span>
+            <span class="current">Ejercicio 01</span>
+        </div>
+    </nav>
+    
 
     <!-- ============================================================
     FONDO
@@ -920,5 +932,9 @@
 
     </div>
 
+
+    <footer class="site-footer">
+        ✨ Semana 10 · Shirley Yahana Pérez Ramos · <a href="../../index.jsp">Ver portafolio completo</a> ✨
+    </footer>
 </body>
 </html>
