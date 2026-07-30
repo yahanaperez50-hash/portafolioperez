@@ -719,8 +719,7 @@
                 antes de enfrentar maldiciones mayores.
             </p>
         </header>
-
-        <!-- ====== TARJETA DE INFORMACIÓN ====== -->
+        <!-- ====== BOTONES DE ACCIÓN ====== -->
         <section class="info-card animate-on-scroll">
             <div class="card-icon">
                 <i class="fas fa-calculator"></i>
@@ -731,69 +730,6 @@
                 a través de ejercicios prácticos de cálculo geométrico. Cada ejercicio está 
                 diseñado para fortalecer tu lógica y comprensión de conceptos básicos.
             </p>
-
-            <!-- ====== TEMAS A TRATAR ====== -->
-            <!-- ====== TEMAS A TRATAR ====== -->
-            <div class="temas-grid">
-                <div class="tema-item">
-                    <div class="week-badge-large" align="center">
-                        Ejercicio 1
-                    </div>
-                    <i class="fas fa-square"></i>
-                    <h4>Rectángulo</h4>
-                    <p>Área y perímetro</p>
-                    <!-- BOTÓN EJECUTAR AGREGADO -->
-                    <a href="ejercicio1.jsp" class="btn-ejecutar">
-                        <i class="fas fa-play"></i> Ejecutar
-                    </a>
-                </div>
-                <div class="tema-item">
-                    <div class="week-badge-large" align="center">
-                        Ejercicio 2
-                    </div>
-                    <i class="fas fa-circle"></i>
-                    <h4>Círculo</h4>
-                    <p>Área y circunferencia</p>
-                    <!-- BOTÓN EJECUTAR (próximamente) -->
-                    <a href="ejercicio2.jsp" class="btn-ejecutar">
-                        <i class="fas fa-play"></i> Ejecutar
-                    </a>
-                </div>
-                <div class="tema-item">
-                    <div class="week-badge-large" align="center">
-                        Ejercicio 3
-                    </div>
-                    <i class="fas fa-triangle"></i>
-                    <h4>Triángulo</h4>
-                    <p>Área y tipos</p>
-                    <!-- BOTÓN EJECUTAR (próximamente) -->
-                    <a href="#" class="btn-ejecutar" >
-                        <i class="fas fa-play"></i> Ejecutar
-                    </a>
-                </div>
-                <div class="tema-item">
-                    <div class="week-badge-large" align="center">
-                        Ejercicio 4
-                    </div>
-                    <i class="fas fa-arrows-alt-h"></i>
-                    <h4>Conversiones</h4>
-                    <p>Unidades y medidas</p>
-                    <!-- BOTÓN EJECUTAR (próximamente) -->
-                    <a href="#" class="btn-ejecutar" ">
-                        <i class="fas fa-play"></i> Ejecutar
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- ====== BOTONES DE ACCIÓN ====== -->
-                <!-- ====== EJERCICIOS ADICIONALES (agregados) ====== -->
-        <section class="info-card animate-on-scroll">
-            <div class="card-icon">
-                <i class="fas fa-star"></i>
-            </div>
-            <h2>🎯 Ejercicios Adicionales</h2>
-            <div class="ejercicios-grid" style="margin-top:20px;">
             <div class="ejercicio-item">
                 <div class="ejercicio-icon"><i class="fas fa-code"></i></div>
                 <h4>Ejercicio 01 · Rectángulo</h4>
