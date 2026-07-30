@@ -1,0 +1,6 @@
+nbproject/
+build/
+dist/
+*.log
+.git
+.gitignore
