@@ -1,0 +1,86 @@
+package com.zonajava.servlets;
+
+import java.io.IOException;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.util.HashMap;
+import java.util.Map;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpSession;
+
+@WebServlet("/AdminConfigServlet")
+public class AdminConfigServlet extends HttpServlet {
+    @Override
+    protected void doGet(HttpServletRequest request, HttpServletResponse response)
+            throws ServletException, IOException {
+        
+        HttpSession session = request.getSession(false);
+        if (session == null || session.getAttribute("admin") == null) {
+            response.sendRedirect("login.jsp?redirect=AdminConfigServlet");
+            return;
+        }
+
+        try {
+Connection conn = ConexionDB.getConnection();
+            
+            Map<String, String> config = new HashMap<>();
+            String sql = "SELECT clave, valor FROM configuracion";
+            PreparedStatement stmt = conn.prepareStatement(sql);
+            ResultSet rs = stmt.executeQuery();
+            
+            while (rs.next()) {
+                config.put(rs.getString("clave"), rs.getString("valor"));
+            }
+            
+            rs.close();
+            stmt.close();
+            conn.close();
+            
+            request.setAttribute("config", config);
+            request.getRequestDispatcher("admin-config.jsp").forward(request, response);
+            
+        } catch (Exception e) {
+            e.printStackTrace();
+            response.sendRedirect("admin.jsp?error=config");
+        }
+    }
+
+    @Override
+    protected void doPost(HttpServletRequest request, HttpServletResponse response)
+            throws ServletException, IOException {
+        
+        HttpSession session = request.getSession(false);
+        if (session == null || session.getAttribute("admin") == null) {
+            response.sendRedirect("login.jsp");
+            return;
+        }
+
+        String clave = request.getParameter("clave");
+        String valor = request.getParameter("valor");
+
+        try {
+Connection conn = ConexionDB.getConnection();
+            
+            String sql = "UPDATE configuracion SET valor = ? WHERE clave = ?";
+            PreparedStatement stmt = conn.prepareStatement(sql);
+            stmt.setString(1, valor);
+            stmt.setString(2, clave);
+            stmt.executeUpdate();
+            
+            stmt.close();
+            conn.close();
+            
+            response.sendRedirect("AdminConfigServlet?success=1");
+            
+        } catch (Exception e) {
+            e.printStackTrace();
+            response.sendRedirect("AdminConfigServlet?error=1");
+        }
+    }
+}
